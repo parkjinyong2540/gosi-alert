@@ -2,8 +2,8 @@ name: 시군별 고시공고 알림
 
 on:
   schedule:
-    # 한국 시간(KST) 기준 매일 18:00 (UTC 기준 09:00)
-    - cron: '0 9 * * *'
+    # 한국 시간(KST) 기준 매일 오전 9시, 낮 12시, 오후 6시
+    - cron: '0 0,3,9 * * *'
   workflow_dispatch:
 
 jobs:
